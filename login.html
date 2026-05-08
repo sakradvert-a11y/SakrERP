@@ -1,0 +1,27 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Login</title>
+</head><body style="text-align:center;font-family:Arial;background:#111;color:white;padding-top:100px;"><h2>🔐 Login</h2><input id="u" placeholder="Username"><br><br>
+<input id="p" type="password" placeholder="Password"><br><br>
+
+<button onclick="login()">Login</button>
+
+<script>
+function login(){
+  let u = document.getElementById("u").value;
+  let p = document.getElementById("p").value;
+
+  if(u=="admin" && p=="1234"){
+    document.body.innerHTML = `
+      <h1>✨ Sakr ERP System ✨</h1>
+      <button onclick="alert('Invoices')">Invoices</button>
+      <button onclick="alert('Inventory')">Inventory</button>
+      <button onclick="alert('Reports')">Reports</button>
+    `;
+  } else {
+    alert("Wrong data");
+  }
+}
+</script></body>
+</html>
